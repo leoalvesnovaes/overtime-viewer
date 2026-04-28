@@ -1,0 +1,310 @@
+[2m18:28:20[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/utils/csvParser.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/utils/csvParser.ts) in C:/Users/leonardo.alves/overtime-viewer/src/App.tsx. Does the file exist?
+[2m18:29:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/utils/dataNormalizer.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/utils/dataNormalizer.ts) in C:/Users/leonardo.alves/overtime-viewer/src/App.tsx. Does the file exist?
+[2m18:29:55[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] SyntaxError: The requested module '/src/utils/dataNormalizer.ts?t=1777325394932' does not provide an export named 'filterNormalizedRecords'
+[2m18:29:55[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:29:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mSyntaxError[22m: The requested module '/src/utils/dataNormalizer.ts?t=1777325394932' does not provide an export named 'filterNormalizedRecords'
+[39m
+[2m18:29:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mSyntaxError[22m: The requested module '/src/utils/dataNormalizer.ts?t=1777325394932' does not provide an export named 'filterNormalizedRecords'
+[39m
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/types/overtime.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/types/overtime.ts) in C:/Users/leonardo.alves/overtime-viewer/src/utils/csvParser.ts. Does the file exist?
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/types/overtime.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/types/overtime.ts) in C:/Users/leonardo.alves/overtime-viewer/src/utils/csvParser.ts. Does the file exist?
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ColumnMapper.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ColumnMapper.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] SyntaxError: The requested module '/src/types/overtime.ts?t=1777327130832' does not provide an export named 'SOURCE_FILE_COLUMN'
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ColumnMapper.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] SyntaxError: The requested module '/src/types/overtime.ts?t=1777327130832' does not provide an export named 'SOURCE_FILE_COLUMN'
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] SyntaxError: The requested module '/src/types/overtime.ts?t=1777327130832' does not provide an export named 'SOURCE_FILE_COLUMN'
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] SyntaxError: The requested module '/src/types/overtime.ts?t=1777327130832' does not provide an export named 'SOURCE_FILE_COLUMN'
+[2m18:58:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ColumnMapper.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m18:58:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mSyntaxError[22m: The requested module '/src/types/overtime.ts?t=1777327130832' does not provide an export named 'SOURCE_FILE_COLUMN'
+[39m
+[2m18:58:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mSyntaxError[22m: The requested module '/src/types/overtime.ts?t=1777327130832' does not provide an export named 'SOURCE_FILE_COLUMN'
+[39m
+[2m19:16:27[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/types/overtime.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/types/overtime.ts) in C:/Users/leonardo.alves/overtime-viewer/src/App.tsx. Does the file exist?
+[2m19:16:27[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/types/overtime.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/types/overtime.ts) in C:/Users/leonardo.alves/overtime-viewer/src/App.tsx. Does the file exist?
+[2m19:16:27[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/types/overtime.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/types/overtime.ts) in C:/Users/leonardo.alves/overtime-viewer/src/App.tsx. Does the file exist?
+[2m19:16:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/utils/csvParser.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/utils/csvParser.ts) in C:/Users/leonardo.alves/overtime-viewer/src/App.tsx. Does the file exist?
+[2m19:17:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/utils/dataNormalizer.ts (resolved id: C:/Users/leonardo.alves/overtime-viewer/src/utils/dataNormalizer.ts) in C:/Users/leonardo.alves/overtime-viewer/src/App.tsx. Does the file exist?
+[2m19:17:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > updateMemo node_modules/react-dom/cjs/react-dom-client.development.js:8795:18
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26484:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:17:54[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:17:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > updateMemo node_modules/react-dom/cjs/react-dom-client.development.js:8795:18
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26484:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:17:54[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:17:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:17:54[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:17:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:17:54[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/KpiCards.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m19:18:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:11[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:11[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:11[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:11[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/Filters.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m19:18:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/Filters.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m19:18:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:46[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:46[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:46[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m19:18:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'normalize')
+[39m > normalizeText src/utils/dataNormalizer.ts:11:5
+    9  |  export const normalizeText = (value: string) =>
+    10 |    value
+    11 |      .normalize('NFD')
+       |       ^
+    12 |      .replace(/[\u0300-\u036f]/g, '')
+    13 |      .toLowerCase()
+ > filterRecords src/utils/dataNormalizer.ts:172:23
+ > src/App.tsx:95:10
+ > mountMemo node_modules/react-dom/cjs/react-dom-client.development.js:8777:22
+ > Object.useMemo node_modules/react-dom/cjs/react-dom-client.development.js:26216:17
+ > exports.useMemo node_modules/react/cjs/react.development.js:1251:33
+ > App src/App.tsx:94:26
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+
+[2m19:18:46[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
